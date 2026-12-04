@@ -6,6 +6,9 @@
 
 **Merged pull requests:**
 
+- ANS-97: Use PyMySQL for the Roundcube database import [\#30](https://github.com/buluma/ansible-role-roundcubemail/pull/30) ([buluma](https://github.com/buluma))
+- Bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#29](https://github.com/buluma/ansible-role-roundcubemail/pull/29) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#28](https://github.com/buluma/ansible-role-roundcubemail/pull/28) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#27](https://github.com/buluma/ansible-role-roundcubemail/pull/27) ([buluma](https://github.com/buluma))
 
 ## [v26.11.0](https://github.com/buluma/ansible-role-roundcubemail/tree/v26.11.0) (2026-11-22)
