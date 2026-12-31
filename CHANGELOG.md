@@ -6,6 +6,9 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#36](https://github.com/buluma/ansible-role-roundcubemail/pull/36) ([buluma](https://github.com/buluma))
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#34](https://github.com/buluma/ansible-role-roundcubemail/pull/34) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#33](https://github.com/buluma/ansible-role-roundcubemail/pull/33) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-104: Route Roundcube schema imports by database engine [\#32](https://github.com/buluma/ansible-role-roundcubemail/pull/32) ([buluma](https://github.com/buluma))
 - Update CHANGELOG.md [\#31](https://github.com/buluma/ansible-role-roundcubemail/pull/31) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-97: Use PyMySQL for the Roundcube database import [\#30](https://github.com/buluma/ansible-role-roundcubemail/pull/30) ([buluma](https://github.com/buluma))
